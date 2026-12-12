@@ -2,6 +2,8 @@
 
 A web prototype that makes environmental action in Ethiopia **visible, accessible and traceable**: discover projects, follow every tree from seedling to forest, ask climate questions, and manage records, all in one place.
 
+**▶ Live demo: [egox-ay.vercel.app](https://egox-ay.vercel.app/)**
+
 Built for the AY Labs E-GOX demo challenge.
 
 > **Demonstration data only.** All projects, organisations, people and figures are fictional. Place names and coordinates are real so the map is meaningful. Nothing here is official or verified, and no institutional endorsement is claimed.
@@ -84,6 +86,8 @@ Open **http://localhost:5173**.
 ---
 
 ## A two-minute tour
+
+Open the [live demo](https://egox-ay.vercel.app/) or a local copy, then:
 
 1. **Home:** move your pointer over the 3D map, then click a pin to open that project.
 2. **Project:** on *Jimma Highlands Coffee Agroforestry*, click **Log a contribution** and add 50 seedlings. The log and the progress bar update immediately.
